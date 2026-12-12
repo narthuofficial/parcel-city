@@ -1,8 +1,0 @@
-:root{box-sizing:border-box;color-scheme:dark;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
-html,body{margin:0;height:100%;overflow:hidden;background:#14213d;color:#fff;font-family:system-ui,sans-serif}
-canvas{display:block}
-#hud,#card{position:fixed;background:#14213d;border:2px solid #ffd166;border-radius:10px}
-#hud{left:12px;top:calc(12px + env(safe-area-inset-top,0px));padding:10px 16px;line-height:1.6}
-#card{inset:0;margin:auto;width:min(400px,85%);height:max-content;padding:22px 26px}
-button{font:inherit;font-weight:700;background:#ffd166;color:#14213d;border:0;border-radius:6px;padding:10px 22px;cursor:pointer}
-#modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}#modes[hidden]{display:none}[data-mode=missions]{background:#06d6a0}[data-mode=race]{background:#ff5d8f}[data-mode=multi]{background:#5ec8ff}#card{inset:0;margin:0;width:auto;height:auto;border:0;border-radius:0;display:flex;flex-direction:column;justify-content:safe center;overflow:auto;padding:4vw;color:#fff;background:linear-gradient(90deg,rgba(30,12,70,.92),rgba(30,12,70,.5) 40%,transparent 65%)}#card[hidden],#garage[hidden]{display:none}#card>*{max-width:440px;flex-shrink:0}#card h1{font-size:clamp(40px,6vw,80px)}#garage{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:18px;font-size:20px}#carName{min-width:150px;text-align:center}#swatches{display:flex;gap:10px;width:100%}#swatches button{width:36px;height:36px;padding:0;border:3px solid #fff;border-radius:50%}#modes button{padding:18px;font-size:19px}
